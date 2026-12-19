@@ -207,7 +207,7 @@ tryboot — any Pi 4 EEPROM from 2023 on.
 - **Nix**: flake input `github:danielbodart/nix-raspios-imagebuilder/v<version>`
   with `inputs.nixpkgs.follows = "nixpkgs"`; the apps (`packages.<system>.lock`,
   `.flash`, `.upgrade`), `lib.mkImage` and `raspiosModules`. Built by nixpkgs
-  (nixos-26.05), the apps cached at `danielbodart.cachix.org`.
+  (nixos-unstable), the apps cached at `danielbodart.cachix.org`.
 - Not shipped: Docker - nothing here runs as a service; an image is built by
   Nix from a lock its owner makes.
 - Not shipped: tarball + systemd - the apps are shell scripts over Nix, ssh

@@ -1,6 +1,6 @@
 # The weekly update: every dependency nix-raspios-imagebuilder has, moved in
 # the one window a week all of danielbodart's repos share, Sunday 21:23 UTC.
-# nix-config follows at 23:23 on the same nixos-26.05, so the apps this
+# nix-config follows at 23:23 on the same nixos-unstable, so the apps this
 # builds and pushes are the derivations nix-config builds.
 #
 # What moves: the flake's inputs (nix flake update), and mise.toml's tools,
